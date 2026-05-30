@@ -1,0 +1,8 @@
+Dockerfile
+.gitignore
+README.md
+.env
+node_modules/
+dist/
+.vscode/
+.DS_Store
